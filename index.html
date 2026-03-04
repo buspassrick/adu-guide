@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The California ADU Playbook — Commission Qualified</title>
+<meta name="description" content="California homeowners: get the complete step-by-step guide to planning, building, and cash-flowing an ADU the right way. $27. Instant download.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400;1,9..144,600&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+
+<style>
+  /* ─────────────────────────────────────────
+     VINTAGE EDITORIAL — Design Tokens
+  ───────────────────────────────────────── */
+  :root {
+    --cream: #F9F5EE;
+    --cream-dark: #F1EBE0;
+    --ink: #1C1A18;
+    --dark-brown: #2E2820;
+    --warm-mid: #5C4E3A;
+    --accent: #B85C38;
+    --accent-hover: #9E4E2E;
+    --accent-light: #F4E4DA;
+    --rule-color: #C9B99A;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'Work Sans', system-ui, sans-serif;
+    --max-w: 1080px;
+    --col: 680px;
+  }
+
+  /* ─────────────────────────────────────────
+     RESET
+  ───────────────────────────────────────── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  img { display: block; max-width: 100%; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ─────────────────────────────────────────
+     UTILITIES
+  ───────────────────────────────────────── */
+  .container {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  .col-narrow {
+    max-width: var(--col);
+    margin: 0 auto;
+  }
+
+  .rule-accent {
+    width: 56px;
+    height: 3px;
+    background: var(--accent);
+    margin-bottom: 1.5rem;
+  }
+
+  .eyebrow {
+    font-family: var(--font-body);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1rem;
+  }
+
+  /* ─────────────────────────────────────────
+     NAV
+  ───────────────────────────────────────── */
+  nav {
+    background: var(--dark-brown);
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-brand {
+    font-family: var(--font-body);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(249,245,238,0.6);
+    text-decoration: none;
+  }
+
+  .nav-cta {
+    background: var(--accent);
+    color: white;
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.5rem 1.25rem;
+    border-radius: 3px;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+
+  .nav-cta:hover { background: var(--accent-hover); }
+
+  /* ─────────────────────────────────────────
+     HERO
+  ───────────────────────────────────────── */
+  .hero {
+    background: var(--dark-brown);
+    padding: 5rem 2rem 0;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      repeating-linear-gradient(90deg, transparent, transparent 59px, rgba(201,185,154,0.06) 60px),
+      repeating-linear-gradient(0deg, transparent, transparent 59px, rgba(201,185,154,0.06) 60px);
+    pointer-events: none;
+  }
+
+  .hero-inner { position: relative; z-index: 1; }
+
+  .hero-label {
+    font-family: var(--font-body);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1.25rem;
+  }
+
+  .hero h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2.4rem, 6vw, 4.2rem);
+    font-weight: 700;
+    color: var(--cream);
+    line-height: 1.07;
+    margin-bottom: 1.5rem;
+    font-optical-sizing: auto;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: #E8C5A8;
+  }
+
+  .hero-sub {
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 1.8vw, 1.15rem);
+    font-weight: 300;
+    color: rgba(249,245,238,0.72);
+    line-height: 1.65;
+    max-width: 560px;
+    margin: 0 auto 2.5rem;
+  }
+
+  /* Book mockup */
+  .hero-book-wrap {
+    margin: 0 auto;
+    max-width: 380px;
+    position: relative;
+  }
+
+  .book-mockup {
+    background: var(--ink);
+    border-radius: 6px 14px 14px 6px;
+    width: 280px;
+    margin: 0 auto;
+    aspect-ratio: 8.5 / 11;
+    position: relative;
+    box-shadow:
+      -6px 0 0 rgba(255,255,255,0.04),
+      -10px 4px 20px rgba(0,0,0,0.5),
+      4px 8px 40px rgba(0,0,0,0.4);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.5rem;
+    text-align: center;
+  }
+
+  .book-mockup::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 14px;
+    background: linear-gradient(to right, rgba(255,255,255,0.03), transparent);
+    border-right: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .book-stripe {
+    width: 36px;
+    height: 3px;
+    background: var(--accent);
+    margin: 0 auto 1rem;
+  }
+
+  .book-label {
+    font-family: var(--font-body);
+    font-size: 0.5rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(201,185,154,0.55);
+    margin-bottom: 0.75rem;
+  }
+
+  .book-title {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--cream);
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+    font-optical-sizing: auto;
+  }
+
+  .book-title em {
+    font-style: italic;
+    color: #E8C5A8;
+  }
+
+  .book-rule {
+    width: 28px;
+    height: 1px;
+    background: rgba(201,185,154,0.35);
+    margin: 0.85rem auto;
+  }
+
+  .book-sub {
+    font-family: var(--font-body);
+    font-size: 0.55rem;
+    font-weight: 300;
+    font-style: italic;
+    color: rgba(249,245,238,0.5);
+    line-height: 1.5;
+    padding: 0 0.25rem;
+  }
+
+  .book-author {
+    position: absolute;
+    bottom: 1rem;
+    font-family: var(--font-body);
+    font-size: 0.45rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(201,185,154,0.4);
+  }
+
+  /* ─────────────────────────────────────────
+     HERO CTA BLOCK
+  ───────────────────────────────────────── */
+  .hero-cta-block {
+    background: var(--cream);
+    border-radius: 12px 12px 0 0;
+    margin: 3rem auto 0;
+    max-width: 560px;
+    padding: 2rem 2rem 2.5rem;
+    text-align: center;
+  }
+
+  .price-display {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .price-amount {
+    font-family: var(--font-display);
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: var(--dark-brown);
+    line-height: 1;
+    font-optical-sizing: auto;
+  }
+
+  .price-desc {
+    font-size: 0.8rem;
+    color: var(--warm-mid);
+    font-weight: 400;
+  }
+
+  .btn-primary {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 1rem 2.5rem;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.1s;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 0.75rem;
+  }
+
+  .btn-primary:hover {
+    background: var(--accent-hover);
+    transform: translateY(-1px);
+  }
+
+  .btn-primary:active { transform: translateY(0); }
+
+  .hero-trust {
+    font-size: 0.75rem;
+    color: var(--warm-mid);
+    font-weight: 400;
+  }
+
+  /* ─────────────────────────────────────────
+     SOCIAL PROOF STRIP
+  ───────────────────────────────────────── */
+  .proof-strip {
+    background: var(--cream-dark);
+    border-top: 1px solid var(--rule-color);
+    border-bottom: 1px solid var(--rule-color);
+    padding: 1.25rem 2rem;
+  }
+
+  .proof-strip-inner {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .proof-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--warm-mid);
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  .proof-icon {
+    font-size: 1rem;
+    color: var(--accent);
+  }
+
+  /* ─────────────────────────────────────────
+     THE PROBLEM SECTION
+  ───────────────────────────────────────── */
+  .section {
+    padding: 5rem 2rem;
+  }
+
+  .section-alt {
+    background: var(--cream-dark);
+    border-top: 1px solid var(--rule-color);
+    border-bottom: 1px solid var(--rule-color);
+  }
+
+  .section-dark {
+    background: var(--dark-brown);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .section-dark::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      repeating-linear-gradient(90deg, transparent, transparent 59px, rgba(201,185,154,0.04) 60px),
+      repeating-linear-gradient(0deg, transparent, transparent 59px, rgba(201,185,154,0.04) 60px);
+    pointer-events: none;
+  }
+
+  .section-dark .container { position: relative; z-index: 1; }
+
+  .section h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+    font-weight: 700;
+    color: var(--dark-brown);
+    line-height: 1.15;
+    margin-bottom: 1.25rem;
+    font-optical-sizing: auto;
+  }
+
+  .section-dark h2 { color: var(--cream); }
+
+  .section p {
+    font-size: 1rem;
+    font-weight: 300;
+    color: var(--warm-mid);
+    line-height: 1.75;
+    margin-bottom: 1.25rem;
+  }
+
+  .section p:last-child { margin-bottom: 0; }
+
+  .section-dark p { color: rgba(249,245,238,0.72); }
+
+  /* ─────────────────────────────────────────
+     PROBLEM LIST
+  ───────────────────────────────────────── */
+  .problem-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+    margin-top: 2.5rem;
+  }
+
+  .problem-card {
+    background: white;
+    border: 1px solid var(--rule-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .problem-icon {
+    font-size: 1.2rem;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+    opacity: 0.7;
+  }
+
+  .problem-card-text {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--warm-mid);
+    line-height: 1.6;
+  }
+
+  .problem-card-text strong {
+    display: block;
+    font-weight: 600;
+    color: var(--dark-brown);
+    margin-bottom: 0.25rem;
+    font-size: 0.95rem;
+  }
+
+  /* ─────────────────────────────────────────
+     WHAT'S INSIDE
+  ───────────────────────────────────────── */
+  .toc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    margin-top: 2.5rem;
+  }
+
+  .toc-card {
+    background: white;
+    border: 1px solid var(--rule-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+    border-top: 3px solid var(--accent);
+  }
+
+  .toc-card-num {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 700;
+    color: rgba(184,92,56,0.18);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    font-optical-sizing: auto;
+  }
+
+  .toc-card-title {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--dark-brown);
+    margin-bottom: 0.5rem;
+    line-height: 1.25;
+    font-optical-sizing: auto;
+  }
+
+  .toc-card-desc {
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: var(--warm-mid);
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  /* ─────────────────────────────────────────
+     PULL QUOTE
+  ───────────────────────────────────────── */
+  .pull-quote-section {
+    padding: 4rem 2rem;
+    background: var(--dark-brown);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .pull-quote-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      repeating-linear-gradient(90deg, transparent, transparent 59px, rgba(201,185,154,0.04) 60px);
+    pointer-events: none;
+  }
+
+  .pull-quote-text {
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+    font-style: italic;
+    font-weight: 300;
+    color: var(--cream);
+    line-height: 1.55;
+    max-width: 680px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    font-optical-sizing: auto;
+  }
+
+  .pull-quote-rule {
+    width: 40px;
+    height: 2px;
+    background: var(--accent);
+    margin: 1.5rem auto 0;
+  }
+
+  /* ─────────────────────────────────────────
+     STAT ROW
+  ───────────────────────────────────────── */
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1px;
+    background: var(--rule-color);
+    border: 1px solid var(--rule-color);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 2.5rem;
+  }
+
+  .stat-item {
+    background: white;
+    padding: 1.75rem 1.5rem;
+    text-align: center;
+  }
+
+  .stat-number {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 0.35rem;
+    font-optical-sizing: auto;
+  }
+
+  .stat-label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--warm-mid);
+    line-height: 1.45;
+  }
+
+  /* ─────────────────────────────────────────
+     WHAT YOU GET
+  ───────────────────────────────────────── */
+  .value-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 1.5rem;
+  }
+
+  .value-list li {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    padding: 0.85rem 0;
+    border-bottom: 1px solid rgba(201,185,154,0.3);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--warm-mid);
+  }
+
+  .value-list li:last-child { border-bottom: none; }
+
+  .check-icon {
+    color: var(--accent);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 0.15rem;
+    font-size: 0.9rem;
+  }
+
+  /* ─────────────────────────────────────────
+     TESTIMONIALS / CASE STUDIES
+  ───────────────────────────────────────── */
+  .story-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+    margin-top: 2.5rem;
+  }
+
+  .story-card {
+    background: white;
+    border: 1px solid var(--rule-color);
+    border-radius: 8px;
+    padding: 1.75rem;
+  }
+
+  .story-location {
+    font-family: var(--font-body);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.75rem;
+  }
+
+  .story-headline {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--dark-brown);
+    margin-bottom: 0.75rem;
+    line-height: 1.3;
+    font-optical-sizing: auto;
+  }
+
+  .story-body {
+    font-size: 0.875rem;
+    color: var(--warm-mid);
+    line-height: 1.65;
+    margin: 0;
+  }
+
+  .story-result {
+    display: inline-block;
+    background: var(--accent-light);
+    color: var(--accent);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.75rem;
+    border-radius: 3px;
+    margin-top: 1rem;
+  }
+
+  /* ─────────────────────────────────────────
+     COMPARISON TABLE
+  ───────────────────────────────────────── */
+  .compare-wrap {
+    overflow-x: auto;
+    margin-top: 2.5rem;
+    border-radius: 8px;
+    border: 1px solid var(--rule-color);
+  }
+
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+  }
+
+  .compare-table thead tr {
+    background: var(--dark-brown);
+    color: var(--cream);
+  }
+
+  .compare-table thead th {
+    padding: 0.9rem 1.25rem;
+    text-align: left;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .compare-table thead th:first-child {
+    width: 30%;
+  }
+
+  .compare-table tbody tr:nth-child(even) {
+    background: rgba(201,185,154,0.1);
+  }
+
+  .compare-table tbody td {
+    padding: 0.85rem 1.25rem;
+    border-top: 1px solid rgba(201,185,154,0.25);
+    vertical-align: middle;
+    color: var(--warm-mid);
+    line-height: 1.5;
+  }
+
+  .compare-table tbody td:first-child {
+    font-weight: 500;
+    color: var(--dark-brown);
+  }
+
+  .compare-table tbody td strong {
+    color: var(--dark-brown);
+    font-weight: 600;
+  }
+
+  /* ─────────────────────────────────────────
+     CTA SECTION
+  ───────────────────────────────────────── */
+  .cta-section {
+    padding: 5rem 2rem;
+    text-align: center;
+    background: var(--dark-brown);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      repeating-linear-gradient(90deg, transparent, transparent 59px, rgba(201,185,154,0.06) 60px),
+      repeating-linear-gradient(0deg, transparent, transparent 59px, rgba(201,185,154,0.06) 60px);
+    pointer-events: none;
+  }
+
+  .cta-section .container { position: relative; z-index: 1; }
+
+  .cta-section h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-weight: 700;
+    color: var(--cream);
+    line-height: 1.12;
+    margin-bottom: 1.25rem;
+    font-optical-sizing: auto;
+  }
+
+  .cta-section h2 em { font-style: italic; color: #E8C5A8; }
+
+  .cta-sub {
+    font-size: 1rem;
+    font-weight: 300;
+    color: rgba(249,245,238,0.7);
+    max-width: 500px;
+    margin: 0 auto 2rem;
+    line-height: 1.7;
+  }
+
+  .cta-box {
+    background: var(--cream);
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    max-width: 460px;
+    margin: 0 auto;
+  }
+
+  .cta-box .price-display { margin-bottom: 0.5rem; }
+
+  .cta-box .price-tagline {
+    font-size: 0.8rem;
+    color: var(--warm-mid);
+    margin-bottom: 1.5rem;
+    font-style: italic;
+  }
+
+  .cta-includes {
+    text-align: left;
+    list-style: none;
+    padding: 0;
+    margin-bottom: 1.5rem;
+  }
+
+  .cta-includes li {
+    display: flex;
+    gap: 0.6rem;
+    align-items: flex-start;
+    font-size: 0.85rem;
+    color: var(--warm-mid);
+    padding: 0.3rem 0;
+    line-height: 1.5;
+  }
+
+  .cta-includes .check-icon { color: var(--accent); font-size: 0.8rem; }
+
+  .cta-guarantee {
+    font-size: 0.75rem;
+    color: var(--warm-mid);
+    line-height: 1.6;
+    margin-top: 0.75rem;
+    font-style: italic;
+  }
+
+  /* ─────────────────────────────────────────
+     FAQ
+  ───────────────────────────────────────── */
+  .faq-list { margin-top: 2rem; }
+
+  .faq-item {
+    border-top: 1px solid var(--rule-color);
+    padding: 1.35rem 0;
+  }
+
+  .faq-q {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--dark-brown);
+    margin-bottom: 0.5rem;
+    line-height: 1.35;
+    font-optical-sizing: auto;
+  }
+
+  .faq-a {
+    font-size: 0.9rem;
+    color: var(--warm-mid);
+    line-height: 1.7;
+    margin: 0;
+  }
+
+  /* ─────────────────────────────────────────
+     FOOTER
+  ───────────────────────────────────────── */
+  footer {
+    background: var(--ink);
+    padding: 2.5rem 2rem;
+    text-align: center;
+  }
+
+  .footer-brand {
+    font-family: var(--font-body);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(201,185,154,0.45);
+    margin-bottom: 0.75rem;
+  }
+
+  .footer-copy {
+    font-size: 0.75rem;
+    color: rgba(201,185,154,0.3);
+    line-height: 1.7;
+  }
+
+  .footer-copy a {
+    color: rgba(201,185,154,0.5);
+    text-decoration: none;
+  }
+
+  /* ─────────────────────────────────────────
+     RESPONSIVE
+  ───────────────────────────────────────── */
+  @media (max-width: 640px) {
+    .hero { padding: 3.5rem 1.5rem 0; }
+    .hero-cta-block { margin-top: 2rem; padding: 1.5rem 1.25rem 2rem; }
+    .section, .cta-section { padding: 3.5rem 1.5rem; }
+    .proof-strip-inner { gap: 1.25rem; }
+    .toc-grid, .problem-grid, .story-grid { grid-template-columns: 1fr; }
+    .stat-row { grid-template-columns: repeat(2, 1fr); }
+    .book-mockup { width: 220px; }
+    nav { padding: 0.85rem 1.25rem; }
+    .nav-cta { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ─── NAV ──────────────────────────────── -->
+<nav>
+  <a href="#" class="nav-brand">Commission Qualified</a>
+  <a href="#get-it" class="nav-cta">Get the Guide — $27</a>
+</nav>
+
+<!-- ─── HERO ─────────────────────────────── -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="container">
+      <p class="hero-label">California Homeowner's Guide</p>
+      <h1>Stop Googling.<br>Start <em>Building.</em></h1>
+      <p class="hero-sub">The complete step-by-step guide to planning, permitting, financing, and cash-flowing an ADU in California — without making a $200,000 mistake.</p>
+
+      <!-- Book mockup -->
+      <div class="hero-book-wrap">
+        <div class="book-mockup">
+          <div class="book-stripe"></div>
+          <div class="book-label">Commission Qualified</div>
+          <div class="book-title">The California <em>ADU</em> Playbook</div>
+          <div class="book-rule"></div>
+          <div class="book-sub">How California Homeowners Plan, Build, and Cash-Flow an Accessory Dwelling Unit the Right Way</div>
+          <div class="book-author">Commission Qualified</div>
+        </div>
+      </div>
+
+      <!-- CTA block that bleeds into white -->
+      <div class="hero-cta-block">
+        <div class="price-display">
+          <span class="price-amount">$27</span>
+          <span class="price-desc">Instant PDF download</span>
+        </div>
+        <a href="#get-it" class="btn-primary">Get the California ADU Playbook →</a>
+        <p class="hero-trust">8,700+ words · 5 chapters · Frameworks, tables &amp; checklists</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PROOF STRIP ───────────────────────── -->
+<div class="proof-strip">
+  <div class="proof-strip-inner">
+    <div class="proof-item"><span class="proof-icon">✓</span> Plain-spoken &amp; framework-driven</div>
+    <div class="proof-item"><span class="proof-icon">✓</span> 2024–2025 California market data</div>
+    <div class="proof-item"><span class="proof-icon">✓</span> Real cost ranges — not estimates</div>
+    <div class="proof-item"><span class="proof-icon">✓</span> ROI calculator included</div>
+    <div class="proof-item"><span class="proof-icon">✓</span> Print-ready PDF</div>
+  </div>
+</div>
+
+<!-- ─── THE PROBLEM ───────────────────────── -->
+<section class="section">
+  <div class="container">
+    <div class="col-narrow">
+      <div class="rule-accent"></div>
+      <p class="eyebrow">Sound familiar?</p>
+      <h2>You know ADUs are a good idea.<br>You just don't know where to start.</h2>
+      <p>The average California homeowner spends months thinking about an ADU — reading articles, watching videos, getting the occasional scary contractor quote — before doing anything. Not because they're not motivated. Because nobody has ever laid the whole thing out simply.</p>
+      <p>This guide does that. Start to finish. No fluff. No jargon. Just the map.</p>
+    </div>
+
+    <div class="problem-grid">
+      <div class="problem-card">
+        <span class="problem-icon">🗺</span>
+        <div class="problem-card-text">
+          <strong>The permit process feels like a maze</strong>
+          Planning permits, building permits, Title 24, HOA reviews — you don't know what order things happen or what you're even submitting.
+        </div>
+      </div>
+      <div class="problem-card">
+        <span class="problem-icon">💸</span>
+        <div class="problem-card-text">
+          <strong>Contractor quotes are all over the place</strong>
+          One quote is $180K. One is $340K. You don't know what's fair, what's included, or what you're actually buying.
+        </div>
+      </div>
+      <div class="problem-card">
+        <span class="problem-icon">🤔</span>
+        <div class="problem-card-text">
+          <strong>You don't know which type of ADU fits your property</strong>
+          JADU, garage conversion, attached, detached — each one has a different cost, income potential, and set of rules.
+        </div>
+      </div>
+      <div class="problem-card">
+        <span class="problem-icon">🏦</span>
+        <div class="problem-card-text">
+          <strong>The financing options are confusing</strong>
+          HELOC, cash-out refi, construction loan, ADU-specific products — you don't know which one fits your situation.
+        </div>
+      </div>
+      <div class="problem-card">
+        <span class="problem-icon">⏳</span>
+        <div class="problem-card-text">
+          <strong>You've been "thinking about it" for a year</strong>
+          The gap between "I should look into this" and "I know exactly what to do next" is exactly what keeps most homeowners stuck.
+        </div>
+      </div>
+      <div class="problem-card">
+        <span class="problem-icon">😬</span>
+        <div class="problem-card-text">
+          <strong>You're worried about making an expensive mistake</strong>
+          This is a $150,000–$450,000 decision. Getting it wrong has consequences. Getting it right changes your financial picture permanently.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PULL QUOTE ────────────────────────── -->
+<div class="pull-quote-section">
+  <p class="pull-quote-text">"The homeowners who do it successfully approach it like a real estate investment first, and a construction project second. That mental shift changes everything."</p>
+  <div class="pull-quote-rule"></div>
+</div>
+
+<!-- ─── THE NUMBERS ───────────────────────── -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="col-narrow">
+      <div class="rule-accent"></div>
+      <p class="eyebrow">The California ADU Opportunity</p>
+      <h2>This isn't a "someday" strategy. The window is open right now.</h2>
+      <p>California passed sweeping laws starting in 2017 that stripped away the local restrictions that used to make ADUs nearly impossible. The state guarantees your right to build. The rental demand is real. The math works. The only thing between you and the outcome is knowing the process.</p>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-item">
+        <div class="stat-number">20K+</div>
+        <div class="stat-label">ADU permits issued in California per year (2022)</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">$4,200</div>
+        <div class="stat-label">Max monthly rent from a well-placed LA ADU</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">35%</div>
+        <div class="stat-label">Property value increase from a properly built detached ADU</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">800 sqft</div>
+        <div class="stat-label">Guaranteed build right — state law, no exceptions</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── WHAT'S INSIDE ─────────────────────── -->
+<section class="section">
+  <div class="container">
+    <div class="col-narrow">
+      <div class="rule-accent"></div>
+      <p class="eyebrow">Inside the guide</p>
+      <h2>Five chapters. The full picture.<br>In the order it actually matters.</h2>
+      <p>Most ADU content is either too surface-level to be useful, or too deep in the weeds to follow. The California ADU Playbook gives you the whole map — each chapter builds on the last so you come out the other side with a clear path, not more confusion.</p>
+    </div>
+
+    <div class="toc-grid">
+      <div class="toc-card">
+        <div class="toc-card-num">01</div>
+        <div class="toc-card-title">The ADU Opportunity</div>
+        <p class="toc-card-desc">Why California law changed, what you're legally entitled to build, and the three reasons homeowners do it. Includes the income math that makes this decision obvious.</p>
+      </div>
+      <div class="toc-card">
+        <div class="toc-card-num">02</div>
+        <div class="toc-card-title">Know Your Options</div>
+        <p class="toc-card-desc">The four ADU types — JADU, garage conversion, attached, detached — with real cost ranges, rental income ranges, and the four-question framework for choosing the right one for your property.</p>
+      </div>
+      <div class="toc-card">
+        <div class="toc-card-num">03</div>
+        <div class="toc-card-title">The Planning Phase</div>
+        <p class="toc-card-desc">What to figure out before you spend a dollar. Site evaluation, zoning, budget, team assembly, and the process sequence — including why financing has to come before design.</p>
+      </div>
+      <div class="toc-card">
+        <div class="toc-card-num">04</div>
+        <div class="toc-card-title">Permits &amp; Approvals</div>
+        <p class="toc-card-desc">What the permit process actually is, what gets submitted, realistic timelines, and the five most common mistakes that delay projects by months. Includes a pre-submission checklist.</p>
+      </div>
+      <div class="toc-card">
+        <div class="toc-card-num">05</div>
+        <div class="toc-card-title">Build, Rent, and Profit</div>
+        <p class="toc-card-desc">Milestone payment structures, the four financing options, the five-number ROI framework, and a sample calculation showing $1,133/month in positive cash flow during payback.</p>
+      </div>
+      <div class="toc-card">
+        <div class="toc-card-num">+</div>
+        <div class="toc-card-title">FAQ &amp; Next Steps</div>
+        <p class="toc-card-desc">Ten questions California homeowners ask most — including property taxes, HOA rules, owner-occupancy, prefab options, and how to find the right contractor. Plus a phase-by-phase next-step guide.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── COST TABLE ────────────────────────── -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="col-narrow">
+      <div class="rule-accent"></div>
+      <p class="eyebrow">The numbers, laid out clearly</p>
+      <h2>What does an ADU actually cost?<br>What does it actually earn?</h2>
+      <p>The guide gives you real cost and income ranges for every ADU type — not best-case scenarios. Here's the table from Chapter 2:</p>
+    </div>
+
+    <div class="compare-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>ADU Type</th>
+            <th>Cost Range</th>
+            <th>Monthly Rent</th>
+            <th>Annual Income</th>
+            <th>Simple Payback</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>JADU</strong></td>
+            <td>$50K–$100K</td>
+            <td>$1,000–$1,800</td>
+            <td>$12K–$21.6K</td>
+            <td>4–8 years</td>
+          </tr>
+          <tr>
+            <td><strong>Garage Conversion</strong></td>
+            <td>$90K–$220K</td>
+            <td>$1,500–$2,800</td>
+            <td>$18K–$33.6K</td>
+            <td>5–12 years</td>
+          </tr>
+          <tr>
+            <td><strong>Attached ADU</strong></td>
+            <td>$140K–$280K</td>
+            <td>$1,800–$3,200</td>
+            <td>$21.6K–$38.4K</td>
+            <td>7–13 years</td>
+          </tr>
+          <tr>
+            <td><strong>Detached New</strong></td>
+            <td>$220K–$450K</td>
+            <td>$2,000–$4,200</td>
+            <td>$24K–$50.4K</td>
+            <td>9–19 years</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:0.78rem; color:var(--warm-mid); margin-top:0.75rem; font-style:italic;">Simple payback = total cost ÷ annual gross income. Actual ROI is better because property value also increases.</p>
+  </div>
+</section>
+
+<!-- ─── REAL STORIES ───────────────────────── -->
+<section class="section">
+  <div class="container">
+    <div class="col-narrow">
+      <div class="rule-accent"></div>
+      <p class="eyebrow">Real homeowners, real results</p>
+      <h2>None of them were property developers.<br>They just followed the process.</h2>
+    </div>
+
+    <div class="story-grid">
+      <div class="story-card">
+        <div class="story-location">San Diego, CA</div>
+        <div class="story-headline">Two-car garage → 800 sq ft, two-bedroom ADU</div>
+        <p class="story-body">She spent $195,000 converting her garage. No architecture degree, no construction experience. Just the right team and a clear process. It now rents for $2,800/month and added $180,000 to her property value.</p>
+        <span class="story-result">Simple payback: under 8 years</span>
+      </div>
+      <div class="story-card">
+        <div class="story-location">San Fernando Valley, CA</div>
+        <div class="story-headline">$285,000 detached build → $220,000 property value added</div>
+        <p class="story-body">He built a 640 sq ft detached ADU in his backyard. His adult son lives in it at below-market rent. The arrangement works financially and personally — and the ADU added $220,000 in appraised value.</p>
+        <span class="story-result">$220K appraised value added</span>
+      </div>
+      <div class="story-card">
+        <div class="story-location">Sacramento, CA</div>
+        <div class="story-headline">$78,000 JADU → $1,350/month, breaking even in 6 years</div>
+        <p class="story-body">A lower-floor JADU conversion for $78,000 that rents for $1,350/month. She's building equity and cash flow at the same time — from a unit that already existed inside her house.</p>
+        <span class="story-result">Break-even: under 6 years</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── WHAT YOU GET ───────────────────────── -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="col-narrow">
+      <div class="rule-accent"></div>
+      <p class="eyebrow">What's in the $27</p>
+      <h2>Everything you need to go from "thinking about it" to knowing exactly what to do next.</h2>
+
+      <ul class="value-list">
+        <li><span class="check-icon">→</span>8,700+ words across 5 complete chapters — not a teaser, the whole thing</li>
+        <li><span class="check-icon">→</span>The four-question ADU type decision framework (Chapter 2)</li>
+        <li><span class="check-icon">→</span>Realistic cost and income ranges for all four ADU types with a comparison table</li>
+        <li><span class="check-icon">→</span>Complete budget frameworks for both a detached ADU and a garage conversion (including soft costs most homeowners forget)</li>
+        <li><span class="check-icon">→</span>The ADU project sequence — the exact order things need to happen</li>
+        <li><span class="check-icon">→</span>The five most common permit mistakes and how to avoid every one</li>
+        <li><span class="check-icon">→</span>Pre-submission permit checklist (10 items)</li>
+        <li><span class="check-icon">→</span>The four financing options compared — HELOC, home equity loan, cash-out refi, ADU-specific loans</li>
+        <li><span class="check-icon">→</span>The five-number ROI framework with a worked sample calculation</li>
+        <li><span class="check-icon">→</span>Ten FAQ answers covering property taxes, HOA, owner-occupancy, prefab, Title 24, and more</li>
+        <li><span class="check-icon">→</span>Phase-by-phase "what to do next" guide based on where you are right now</li>
+        <li><span class="check-icon">→</span>Instant download, print-ready PDF — open it, print it, write in it</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CTA ───────────────────────────────── -->
+<section class="cta-section" id="get-it">
+  <div class="container">
+    <div class="rule-accent" style="margin: 0 auto 1.5rem;"></div>
+    <h2>You're making a <em>$150,000+</em> decision.<br>The guide costs $27.</h2>
+    <p class="cta-sub">The California ADU Playbook gives you the complete map — from understanding your options to running the ROI on your specific situation.</p>
+
+    <div class="cta-box">
+      <div class="price-display">
+        <span class="price-amount">$27</span>
+        <span class="price-desc">one-time</span>
+      </div>
+      <p class="cta-box price-tagline">Instant PDF download · No subscription</p>
+
+      <ul class="cta-includes">
+        <li><span class="check-icon">✓</span>Complete 8,700-word guide, 5 chapters</li>
+        <li><span class="check-icon">✓</span>Frameworks, tables, and checklists throughout</li>
+        <li><span class="check-icon">✓</span>ROI calculator framework with worked example</li>
+        <li><span class="check-icon">✓</span>2024–2025 California market data</li>
+        <li><span class="check-icon">✓</span>Printable pre-submission permit checklist</li>
+      </ul>
+
+      <a href="#" class="btn-primary">Get Instant Access — $27 →</a>
+      <p class="cta-guarantee">Instant download. PDF format. Read it today, start planning tomorrow.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FAQ ───────────────────────────────── -->
+<section class="section">
+  <div class="container">
+    <div class="col-narrow">
+      <div class="rule-accent"></div>
+      <p class="eyebrow">Questions</p>
+      <h2>Before you buy</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-q">Is this for people who are brand new to ADUs?</div>
+          <p class="faq-a">Yes. The guide assumes you know nothing going in and builds from the ground up — what ADUs are, what types exist, what they cost, how the process works, and how to run the numbers. If you've already started planning, the chapters on permits and financing will be immediately useful.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Is this specific to California?</div>
+          <p class="faq-a">Yes — and that's the point. California ADU law is unlike any other state. The state-mandated 800 sq ft build right, the ministerial approval process, the Title 24 requirements, the solar mandate for detached ADUs — all of it is California-specific. This guide covers that landscape accurately.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">How is this different from the free stuff I can find online?</div>
+          <p class="faq-a">Most free ADU content is surface-level, outdated, or written to generate leads for a contractor or lender. This guide is written from the homeowner's perspective — complete, sequenced, and honest about costs and timelines. It's 8,700 words designed to give you a complete picture, not send you back to Google.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">What format is it in?</div>
+          <p class="faq-a">PDF. You download it immediately after purchase, open it in any PDF reader, and it's print-ready if you want a physical copy to write in. No app, no login, no subscription.</p>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Will this tell me if I should build an ADU?</div>
+          <p class="faq-a">It'll give you everything you need to answer that yourself. The ROI framework in Chapter 5 walks you through the five numbers that tell you whether your specific situation makes financial sense. After reading it, you won't be guessing — you'll know.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ────────────────────────────── -->
+<footer>
+  <div class="footer-brand">Commission Qualified</div>
+  <p class="footer-copy">
+    Questions? <a href="mailto:buspassrick@gmail.com">buspassrick@gmail.com</a><br>
+    © Commission Qualified. For educational purposes. Laws and costs change — verify current regulations with a licensed professional in your jurisdiction.
+  </p>
+</footer>
+
+</body>
+</html>
